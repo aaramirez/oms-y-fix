@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OMS, FIX y conexión a bolsa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="La tecnología que lleva una orden desde la pantalla del cliente hasta el motor de la bolsa: el sistema de gestión de órdenes (OMS) y el de ejecución (EMS), los controles previos, el protocolo FIX en su capa de sesión y de aplicación, los *gateways* de la bolsa, el acceso directo al mercado, la latencia y las pruebas de certificación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="index">
+<header class="topbar"><a class="brand" href="index.html">OMS, <b>FIX</b> y conexión a bolsa</a><span class="eyebrow">Curso visual e interactivo · Banca y finanzas</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+
+<header class="hero">
+  <span class="eyebrow">Curso visual e interactivo · Banca y finanzas</span>
+  <h1>Una orden de compra recorre seis sistemas y habla tres idiomas antes de llegar a la bolsa: el camino, pieza por pieza</h1>
+  <p class="lede">Cuando un cliente toca «comprar», su orden entra a un sistema que la valida, la guarda y sigue su estado; pasa por controles que pueden detenerla; se traduce a FIX, el idioma común de los mercados; cruza un *gateway* hacia la bolsa y vuelve convertida en reportes de ejecución. Si alguna pieza falla, la orden se pierde, se duplica o sale sin control, y el error se multiplica a la velocidad del mercado. Este curso abre cada una de esas piezas: cómo está hecho un OMS, qué controla antes de enviar, cómo conversa FIX y cómo sobrevive a un corte, cómo se conecta una casa de bolsa a la bolsa y qué pruebas tiene que pasar antes de mandar su primera orden real.</p>
+</header>
+
+<section>
+  <h2>Cómo usar este curso</h2>
+  <div class="prose">
+    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 13 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Para quién es.</b> Cualquier persona que trabaje en una casa de bolsa, un banco de inversión, una bolsa o un proveedor de esos sistemas: operaciones, mesa, riesgo, cumplimiento, soporte o tecnología. No hace falta formación técnica: cada idea empieza con una analogía y la sigla llega después; quien viene de tecnología encuentra los mensajes y los estados con el detalle suficiente para leer un registro FIX y conversar con la bolsa. Conviene haber pasado por Sociedades de corretaje, sobre todo por los capítulos «OMS, EMS y controles», «El protocolo FIX» y «Conexión con la bolsa», que dan el mapa que aquí se profundiza. Los tipos de orden y el motor de calce están en Sociedades de corretaje; los datos de mercado, también allí; los algoritmos de ejecución, la colocación y la alta frecuencia, en Análisis técnico y *trading* algorítmico; y las redes por dentro, en Redes de computadoras.</p>
+    <p><b>Cómo está hecho.</b> Una casa de bolsa mediana ficticia de la región recorre todo el curso con un proyecto: conectar su OMS a una bolsa nueva y darle acceso directo a un gestor institucional que quiere enviar sus propias órdenes. Cada capítulo avanza el proyecto un paso, desde entender la ruta de la orden hasta pasar la certificación y operar la conexión el primer día. Los laboratorios corren en la página con sesiones y órdenes simuladas: mueves una orden por su máquina de estados, ajustas los controles previos, decodificas y armas mensajes FIX, cortas una sesión a mitad de camino, saturas un *gateway* y mides dónde se va cada microsegundo. Los productos y protocolos se nombran como ejemplos públicos del mercado, y los casos públicos (Knight Capital en 2012) aparecen donde enseñan algo.</p>
+  </div>
+</section>
+
+<details class="stage" id="temario" open><summary><h2><span class="pn">Empieza aquí</span> Tabla de contenido</h2></summary>
+  <div class="mods">
+    <a class="mod" href="temario.html"><span class="n">≡</span><b>Tabla de contenido</b><p>Cada capítulo con sus secciones y sus laboratorios.</p></a>
+  </div>
+</details>
+
+<details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> La ruta de la orden</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="la-ruta-de-punta-a-punta"><span class="n">01</span><b>La ruta de la orden de punta a punta</b><p>Todos los sistemas por los que pasa una orden, de la app a la bolsa y de vuelta, y qué hace cada uno en una frase.</p></div>
+    <div class="mod soon" data-id="el-oms-por-dentro"><span class="n">02</span><b>El OMS por dentro: el registro que no puede perder una orden</b><p>Cómo modela el OMS una orden, su máquina de estados, las órdenes madre e hijas, las asignaciones y la auditoría.</p></div>
+    <div class="mod soon" data-id="ems-y-enrutamiento"><span class="n">03</span><b>El EMS y el enrutamiento: ejecutar en el mercado</b><p>Qué hace el sistema de gestión de ejecución, cómo se decide a qué mercado va cada orden y dónde termina el OMS y empieza el EMS.</p></div>
+    <div class="mod soon" data-id="controles-previos"><span class="n">04</span><b>Controles previos: lo que detiene una orden antes de que salga</b><p>Los límites de crédito, de tamaño y de precio, el botón para apagarlo todo y por qué estos controles son una obligación y no un lujo.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> El protocolo FIX</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="anatomia-de-un-mensaje-fix"><span class="n">05</span><b>Anatomía de un mensaje FIX: etiqueta, valor y suma de verificación</b><p>Cómo está escrito un mensaje FIX campo por campo, qué lleva el encabezado y el final, y cómo se comprueba que llegó entero.</p></div>
+    <div class="mod soon" data-id="la-capa-de-sesion"><span class="n">06</span><b>La capa de sesión: la conversación que no pierde mensajes</b><p>Cómo se abre, se mantiene y se cierra una sesión FIX, y cómo los números de secuencia recuperan lo perdido cuando se corta la línea.</p></div>
+    <div class="mod soon" data-id="la-capa-de-aplicacion"><span class="n">07</span><b>La capa de aplicación: órdenes, ejecuciones y cancelaciones</b><p>Los mensajes de negocio que más se usan, cómo se encadenan los identificadores y cómo se lee un reporte de ejecución.</p></div>
+    <div class="mod soon" data-id="motores-y-dialectos"><span class="n">08</span><b>Motores FIX, dialectos y variantes</b><p>El programa que habla FIX por la casa de bolsa, las reglas propias de cada contraparte y los parientes binarios para baja latencia.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> La conexión a la bolsa</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="gateways-de-la-bolsa"><span class="n">09</span><b>*Gateways* de la bolsa: la puerta y sus reglas</b><p>Por dónde entra la casa de bolsa al mercado, con qué protocolos y sesiones, qué límites impone la bolsa y qué pasa cuando el enlace se cae.</p></div>
+    <div class="mod soon" data-id="acceso-directo-al-mercado"><span class="n">10</span><b>Acceso directo al mercado y acceso patrocinado</b><p>Cómo un cliente institucional envía sus órdenes a la bolsa por la casa de bolsa, quién responde por ellas y qué controles no se pueden delegar.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Rápido, probado y en operación</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="latencia"><span class="n">11</span><b>Latencia: dónde se va cada microsegundo</b><p>Cómo se mide el tiempo de una orden de punta a punta, en qué pieza se gasta y por qué el promedio engaña.</p></div>
+    <div class="mod soon" data-id="certificacion"><span class="n">12</span><b>Pruebas de certificación: antes de la primera orden real</b><p>Qué pruebas pide la bolsa o la contraparte, cómo se preparan los ambientes y qué se revisa el día de salida a producción.</p></div>
+    <div class="mod soon" data-id="operar-las-conexiones"><span class="n">13</span><b>Operar las conexiones cada día: monitoreo, conciliación e incidentes</b><p>El día de la mesa de soporte: abrir las sesiones, vigilarlas, conciliar las ejecuciones y responder cuando algo se rompe en pleno mercado.</p></div>
+  </div>
+</details>
+
+
+
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+</body>
+</html>
